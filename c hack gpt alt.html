@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Campus Information System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url("edu.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+      font-weight: bold;
+    }
+
+    /* Header */
+    header {
+      background: rgba(0,0,0,0.7);
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(5px);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: bold;
+      color: #ffd60a;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      font-size: 18px;
+      transition: all 0.3s ease;
+    }
+    nav a:hover {
+      color: #ffd60a;
+      text-shadow: 0 0 10px #ffd60a;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 100px 20px 50px;
+      background: rgba(0,0,0,0.55);
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .hero h2 {
+      font-size: 52px;
+      margin-bottom: 15px;
+      color: #ffd60a;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      font-weight: bold;
+    }
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: auto;
+      opacity: 0.95;
+      font-weight: bold;
+    }
+
+    /* Dashboard Section */
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 50px;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    }
+    .card h3 {
+      margin-bottom: 15px;
+      color: #ffd60a;
+      font-size: 24px;
+    }
+    .card p {
+      font-size: 16px;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #ffd60a;
+      color: #000;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .card a:hover {
+      background: #ffb703;
+    }
+
+    /* Chatbot */
+    .chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #ffd60a;
+      border: none;
+      border-radius: 50%;
+      width: 65px;
+      height: 65px;
+      cursor: pointer;
+      font-size: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      font-weight: bold;
+    }
+    .chatbox {
+      position: fixed;
+      bottom: 100px;
+      right: 20px;
+      width: 320px;
+      max-height: 420px;
+      background: #fff;
+      color: #000;
+      border-radius: 15px;
+      display: none;
+      flex-direction: column;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+      overflow: hidden;
+      animation: fadeIn 0.3s ease-in-out;
+      font-weight: bold;
+    }
+    .chatbox-header {
+      background: #ffd60a;
+      padding: 12px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .chatbox-messages {
+      flex: 1;
+      padding: 12px;
+      overflow-y: auto;
+      font-size: 14px;
+    }
+    .chatbox-input {
+      display: flex;
+      border-top: 1px solid #ddd;
+    }
+    .chatbox-input input {
+      flex: 1;
+      border: none;
+      padding: 10px;
+      font-size: 14px;
+      outline: none;
+    }
+    .chatbox-input button {
+      background: #ffd60a;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Campus Info System</h1>
+    <nav>
+      <a href="academics.html" target="_blank">Academics</a>
+      <a href="facilities.html" target="_blank">Facilities</a>
+      <a href="events.html" target="_blank">Events</a>
+      <a href="library.html" target="_blank">Library</a>
+      <a href="dining.html" target="_blank">Dining</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h2>Welcome to Your Smart Campus 🎓</h2>
+    <p>Access academics, facilities, events, dining, and library resources – all in one intelligent system with AI support.</p>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard">
+    <div class="card">
+      <h3>📚 Academics</h3>
+      <p>View semester schedules and class timings.</p>
+      <a href="academics.html" target="_blank">Open</a>
+    </div>
+    <div class="card">
+      <h3>🏋️ Facilities</h3>
+      <p>Check gym, labs, and sports facilities.</p>
+      <a href="facilities.html" target="_blank">Open</a>
+    </div>
+    <div class="card">
+      <h3>🎉 Events</h3>
+      <p>Stay updated on cultural and technical fests.</p>
+      <a href="events.html" target="_blank">Open</a>
+    </div>
+    <div class="card">
+      <h3>📖 Library</h3>
+      <p>Know timings, resources, and search books.</p>
+      <a href="library.html" target="_blank">Open</a>
+    </div>
+    <div class="card">
+      <h3>🍴 Dining</h3>
+      <p>View mess menu and cafeteria timings.</p>
+      <a href="dining.html" target="_blank">Open</a>
+    </div>
+  </div>
+
+  <!-- Chatbot -->
+  <button class="chatbot-btn" onclick="toggleChat()">💬</button>
+  <div class="chatbox" id="chatbox">
+    <div class="chatbox-header">Campus Assistant</div>
+    <div class="chatbox-messages" id="messages"></div>
+    <div class="chatbox-input">
+      <input type="text" id="userInput" placeholder="Type your question..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Intelligent Campus Information System | Designed for Students</p>
+  </footer>
+
+  <script>
+    function toggleChat() {
+      const chatbox = document.getElementById('chatbox');
+      chatbox.style.display = chatbox.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    function sendMessage() {
+      const input = document.getElementById('userInput');
+      const messages = document.getElementById('messages');
+      if (input.value.trim() !== "") {
+        let msg = document.createElement("div");
+        msg.textContent = "You: " + input.value;
+        messages.appendChild(msg);
+
+        // Simple bot responses
+        let botMsg = document.createElement("div");
+        if (input.value.toLowerCase().includes("library")) {
+          botMsg.textContent = "Bot: Library is open from 8 AM - 9 PM.";
+        } else if (input.value.toLowerCase().includes("dining")) {
+          botMsg.textContent = "Bot: Dining hall serves breakfast, lunch, and dinner daily.";
+        } else if (input.value.toLowerCase().includes("events")) {
+          botMsg.textContent = "Bot: Next event is Cultural Fest in October.";
+        } else {
+          botMsg.textContent = "Bot: I’ll help you with " + input.value;
+        }
+        messages.appendChild(botMsg);
+
+        input.value = "";
+        messages.scrollTop = messages.scrollHeight;
+      }
+    }
+  </script>
+</body>
+</html>
